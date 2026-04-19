@@ -24,7 +24,7 @@ public class LoginWindow extends JFrame {
     }
 
     private void initializeUI() {
-        setTitle("Vehicle Rental System - Login");
+        setTitle("Smart Vehicle Rental System - Login");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(800, 600);
         setLocationRelativeTo(null);
@@ -36,7 +36,7 @@ public class LoginWindow extends JFrame {
         mainPanel.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
 
         // Title
-        JLabel titleLabel = new JLabel("Vehicle Rental System", JLabel.CENTER);
+        JLabel titleLabel = new JLabel("Smart Vehicle Rental System", JLabel.CENTER);
         titleLabel.setFont(new Font("Arial", Font.BOLD, 24));
         titleLabel.setForeground(new Color(60, 120, 180));
         titleLabel.setBorder(BorderFactory.createEmptyBorder(10, 0, 30, 0));

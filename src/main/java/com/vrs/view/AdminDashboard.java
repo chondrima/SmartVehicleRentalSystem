@@ -48,7 +48,7 @@ public class AdminDashboard extends JFrame {
     }
 
     private void initializeUI() {
-        setTitle("Vehicle Rental System - Admin Dashboard - " + currentAdmin.getFirstName());
+        setTitle("Smart Vehicle Rental System - Admin Dashboard - " + currentAdmin.getFirstName());
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(1000, 700);
         setLocationRelativeTo(null);
