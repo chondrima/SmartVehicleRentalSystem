@@ -1,0 +1,40 @@
+# Compiled class files
+*.class
+build/
+target/
+
+# IDE specific files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Log files
+*.log
+
+# Database files (optional, uncomment if you want to exclude the database)
+# *.db
+# *.sqlite
+
+# Database configuration with credentials
+src/main/resources/database.properties
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Exception for the lib directory containing necessary JARs
+!lib/*.jar
+
+# Documentation generated files
+*.pdf
